@@ -86,6 +86,9 @@ dns:
   cache-algorithm: arc
 
   fake-ip-filter:
+    - '+.ts.net'
+    - '+.tailscale.com'
+    - '+.tailscale.io'
     - "rule-set:fakeipfilter_cn"
     - "rule-set:fakeipfilter_!cn"
     - "rule-set:private_domain"
@@ -175,6 +178,7 @@ rules:
   - RULE-SET, telegram_ip,Telegram
   - RULE-SET, gfw_domain,🚀 Proxies
   - RULE-SET, cn!_domain,🚀 Proxies
+  - IP-CIDR, 100.64.0.0/10,🎯 Direct,no-resolve
   - IP-CIDR, 43.128.250.83/32,🎯 Direct,no-resolve
   - IP-CIDR, 43.155.250.47/32,🎯 Direct,no-resolve
   - RULE-SET, cn_domain,🎯 Direct
